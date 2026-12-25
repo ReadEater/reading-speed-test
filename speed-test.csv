@@ -1,0 +1,18 @@
+group,measure,value,unit
+"all readers, first test",answered every question correctly,25.9,percent of readers
+"all readers, first test","answered more than half correctly, not all",41.7,percent of readers
+"all readers, first test",answered half or fewer correctly,32.3,percent of readers
+"all readers, first test",median speed,205.5,words per minute
+"all readers, first test",median effective speed,149,words per minute
+readers with 5 or more tests,"median speed, first test",209,words per minute
+readers with 5 or more tests,"median speed, latest test",213,words per minute
+readers with 5 or more tests,"median effective speed, first test",185,words per minute
+readers with 5 or more tests,"median effective speed, latest test",183,words per minute
+readers with 5 or more tests,comprehension rose by 10 points or more,45,percent of readers
+readers with 5 or more tests,comprehension fell by 10 points or more,20.5,percent of readers
+readers with 10 or more tests,"median speed, first test",216,words per minute
+readers with 10 or more tests,"median speed, latest test",225,words per minute
+readers with 10 or more tests,"median effective speed, first test",197,words per minute
+readers with 10 or more tests,"median effective speed, latest test",188,words per minute
+readers with 10 or more tests,comprehension rose by 10 points or more,45.9,percent of readers
+readers with 10 or more tests,comprehension fell by 10 points or more,15.3,percent of readers
