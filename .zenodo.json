@@ -1,0 +1,30 @@
+{
+    "upload_type": "dataset",
+    "title": "Reading speed and comprehension: results of an online reading test in English, Russian and Spanish",
+    "creators": [
+        {
+            "name": "Damian, Andrew",
+            "affiliation": "ReadEater",
+            "orcid": "0009-0005-1265-951X"
+        }
+    ],
+    "description": "<p>How much readers understand on their first online reading speed test and what changes for those who repeat it. Medians and shares for whole groups, 27 January to 25 December 2026. Speed is reported both raw and adjusted for comprehension.</p>\n<p>Edition 2026-12. Author: Andrew Damian. Published by <a href=\"https://readeater.com/\">ReadEater</a>. Source page: <a href=\"https://readeater.com/research/speed-test\">https://readeater.com/research/speed-test</a></p>\n<h2>Main results</h2>\n<p><strong>First test.</strong> One reader in four (25.9%) answered every question correctly. Another 41.7% got more than half right but not all, and 32.3% got half or fewer. The median speed was 205.5 words per minute. After adjusting for comprehension, the median was 149.</p>\n<p><strong>Readers who repeated the test.</strong> Their first test against their latest one:</p>\n<table>\n<thead>\n<tr>\n<th>Readers with</th>\n<th>Median speed, words per minute</th>\n<th>Median effective speed</th>\n<th>Comprehension rose</th>\n<th>Comprehension fell</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>5 or more tests</td>\n<td>209 → 213</td>\n<td>185 → 183</td>\n<td>45%</td>\n<td>20.5%</td>\n</tr>\n<tr>\n<td>10 or more tests</td>\n<td>216 → 225</td>\n<td>197 → 188</td>\n<td>45.9%</td>\n<td>15.3%</td>\n</tr>\n</tbody>\n</table>\n<p>Median speed changed little, and median effective speed did not rise. At the same time, more readers improved their comprehension score than lost ground. The shares count readers and the medians describe the middle of the group, so the two can move in different directions.</p>\n<h2>How the test works</h2>\n<p>The test shows one text from a set of 97. Each text exists in English, Russian and Spanish. The reader then answers questions about it, about six per text, with four answer options each.</p>\n<ul>\n<li><strong>Speed</strong> is counted in standard words: 5 characters in English and Spanish, 6 in Russian.</li>\n<li><strong>Effective speed</strong> is speed × (share of correct answers − 0.25) / 0.75. The 0.25 removes lucky guesses, so someone who guesses every answer scores about zero.</li>\n<li><strong>Comprehension rose or fell</strong> means the latest test differs from the first by at least 10 percentage points in the share of correct answers.</li>\n</ul>\n<h2>What is left out</h2>\n<p>Our own team and test accounts, attempts flagged as anomalies, tests without questions, and results outside 50 to 1,200 words per minute. A group of fewer than 30 readers is not reported.</p>\n<h2>How to read the numbers</h2>\n<ul>\n<li><strong>Self-selected readers.</strong> These people chose a reading trainer. They are not a sample of any country or age group.</li>\n<li><strong>Coarse comprehension scale.</strong> With about six questions, one answer moves the score by roughly 17 points.</li>\n<li><strong>No control group.</strong> Part of any change may come from getting used to the test, and readers who kept testing may differ from those who stopped.</li>\n<li><strong>Languages are pooled.</strong> The file does not split results by language.</li>\n<li><strong>Group results only.</strong> The file holds shares and medians for whole groups and nothing about any single person. Group sizes are not published.</li>\n<li><strong>A snapshot.</strong> The web page recalculates its numbers as new tests come in, so they may differ slightly from this edition.</li>\n</ul>\n<h2>Files</h2>\n<ul>\n<li><code>speed-test.csv</code>: 17 rows, 4 columns</li>\n</ul>\n<h2>License and citation</h2>\n<p><a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Please credit the source with a link:</p>\n<blockquote>\n<p>Andrew Damian, ReadEater (2026). Reading speed and comprehension: results of an online reading test in English, Russian and Spanish. Edition 2026-12. <a href=\"https://readeater.com/research/speed-test\">https://readeater.com/research/speed-test</a> <a href=\"https://doi.org/10.5281/zenodo.25626810\">https://doi.org/10.5281/zenodo.25626810</a></p>\n</blockquote>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "version": "2026.12",
+    "language": "eng",
+    "keywords": [
+        "reading speed",
+        "reading comprehension",
+        "words per minute",
+        "silent reading",
+        "reading test",
+        "education"
+    ],
+    "related_identifiers": [
+        {
+            "identifier": "https://readeater.com/research/speed-test",
+            "relation": "isDocumentedBy"
+        }
+    ]
+}
